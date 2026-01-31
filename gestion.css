@@ -1,0 +1,88 @@
+body {
+    font-family: Arial;
+    background: rgb(233, 233, 225);
+    padding: 20px;
+}
+fieldset{
+    background: white;
+    margin: 10px auto;
+    width: 600px;
+    border-radius: 5px;
+}
+form h3{
+    text-align: center;
+    background: blue;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+h3{
+    font-size: 25px;
+    font-family: fantasy;
+    font-weight: bold;
+}
+h2{
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+fieldset input, select{
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+    border: none;
+    background-color:rgb(179, 179, 176);
+}
+fieldset button{
+    background-color: green;
+    padding: 7px;
+    width: 50%;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+fieldset button:hover{
+    background-color: rgb(23, 155, 23);
+}
+.tache{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.tache:hover{
+    cursor: pointer;
+}
+.carte {
+    background: white;
+    padding: 15px;
+    margin-left: 10px;
+    width: 250px;
+    border-radius: 5px;
+}
+.carte .statut{
+    background:rgb(255, 228, 27);
+    width: 30%;
+    color:white;
+    font-weight: bold;
+    border-radius: 8%;
+}
+.carte .modifier{
+    background-color: blue;
+    color: white;
+    padding: 5px;
+    border-radius: 8px;
+    border: none;
+}
+.carte .supprimer{
+    background-color: red;
+    color: white;
+    padding: 5px;
+    border-radius: 8px;
+    border: none;
+}
+.carte a{
+    text-decoration: none;
+}
